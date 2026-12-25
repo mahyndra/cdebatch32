@@ -1,2 +1,5 @@
 create table stg_orders(
+order_id int,
+order_name string,
+order_price float
 );

@@ -1,2 +1,5 @@
 create table stg_customer_new(
+cid int,
+cname string,
+salary int
 )
